@@ -19,6 +19,9 @@ Actualmente me enfoco en integrar infraestructura Azure, análisis de datos y de
 
 **Metodologías & Gestión:** ITIL | Scrum | PMI | Jira | ServiceNow
 
+**Entorno & Flujo de Trabajo:**
+![VS Code](https://img.shields.io/badge/VS_Code-0078D4?style=flat-square&logo=visual-studio-code&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Outlook](https://img.shields.io/badge/Microsoft_Outlook-0078D4?style=flat-square&logo=microsoft-outlook&logoColor=white)
+
 ---
 
 ### 💼 Experiencia Destacada
