@@ -39,4 +39,4 @@ Actualmente me enfoco en integrar infraestructura Azure, análisis de datos y de
 ---
 
 ### 📫 Conectemos
-![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white) [Perfil Profesional](www.linkedin.com/in/taborda-dev)   |   📧 contacto@formacr.xyz
+![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white) [Perfil Profesional](www.linkedin.com/in/taborda-dev)   |   📧 contacto@formacr.xyz |   📧 adminti@formacr.xyz 
